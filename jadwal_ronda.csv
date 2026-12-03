@@ -1,0 +1,5 @@
+id,tanggal,hari,shift,pos_ronda,nama_warga,blok_rumah,status_jadwal,keterangan
+1,2026-12-03,Kamis,Shift 1 (22:00 - 01:00),Pos RT 01,Budi Santoso,Blok A1 No. 05,Aktif,Regu malam Kamis
+2,2026-12-03,Kamis,Shift 1 (22:00 - 01:00),Pos RT 01,Roni Wijaya,Blok A2 No. 11,Aktif,Regu malam Kamis
+3,2026-12-03,Kamis,Shift 2 (01:00 - 04:00),Pos RT 02,Dedi Kurniawan,Blok B1 No. 08,Tukar Jadwal,Tukar dengan regu Jumat
+4,2026-12-04,Jumat,Shift 1 (22:00 - 01:00),Pos Utama,Hendra Pratama,Blok C3 No. 02,Aktif,Regu malam Jumat

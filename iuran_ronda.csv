@@ -1,0 +1,4 @@
+id,tanggal_bayar,periode,nama_warga,blok_rumah,jumlah_iuran,status_bayar,keterangan
+1,2026-12-01,Desember 2026,Budi Santoso,Blok A1 No. 05,25000,Lunas,Iuran bulanan ronda
+2,2026-12-02,Desember 2026,Roni Wijaya,Blok A2 No. 11,25000,Lunas,Transfer ke bendahara
+3,2026-12-03,Desember 2026,Dedi Kurniawan,Blok B1 No. 08,15000,Cicilan / Sebagian,Sisa Rp10.000
